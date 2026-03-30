@@ -1,0 +1,18 @@
+{
+  "common": {
+    "welcome": "Welcome to VidyaPath",
+    "login": "Log In",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit"
+  },
+  "dashboard": {
+    "greeting": "Namaste, {{name}}!",
+    "study_goal": "Today's Study Goal",
+    "jump_back": "Jump Back In"
+  }
+}
